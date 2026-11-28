@@ -1,0 +1,28 @@
+apercu_veille.html
+# Fichiers de configuration confidentiels
+.env
+.env.*
+!.env.example
+
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Fichiers générés par le programme
+digest.html
+apercu_veille.html
+veille_hebdomadaire.html
+*.log
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.venv_test/
